@@ -1,0 +1,9 @@
+// 26.1.2	2026-07-30T11:19:35.0162751	Model Definitions - bbltcg
+fa2483f084e6dbb58e73a1c98614ec787da999af assets/bbltcg/items/basic_card_pack.json
+80e81c44250fe52c172075caae3d7921e5309d9b assets/bbltcg/items/trading_card.json
+3eadb229462b9325b8a8f9ea7a3b0f40b6671093 assets/bbltcg/models/item/basic_card_pack.json
+a36b53499baff3ee9a498fb2f497888ea74db4ea assets/bbltcg/models/item/trading_card_common.json
+c097e9c064a1f04a2ade2fee3552c5f41621d505 assets/bbltcg/models/item/trading_card_epic.json
+6ba5fe1fd1552ec4d5f69b797180c0173c0f6408 assets/bbltcg/models/item/trading_card_legendary.json
+6f3585117495e5355324be7294beaa92669c9df4 assets/bbltcg/models/item/trading_card_rare.json
+c5db9895788da7f5e7375f77b5cbf61f0fafcf3a assets/bbltcg/models/item/trading_card_uncommon.json

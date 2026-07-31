@@ -1,0 +1,34 @@
+{
+  "model": {
+    "type": "bbltcg:card",
+    "base": {
+      "common": "bbltcg:item/trading_card_common",
+      "epic": "bbltcg:item/trading_card_epic",
+      "legendary": "bbltcg:item/trading_card_legendary",
+      "rare": "bbltcg:item/trading_card_rare",
+      "uncommon": "bbltcg:item/trading_card_uncommon"
+    },
+    "frames": {
+      "common": {
+        "type": "minecraft:model",
+        "model": "bbltcg:item/trading_card_common"
+      },
+      "epic": {
+        "type": "minecraft:model",
+        "model": "bbltcg:item/trading_card_epic"
+      },
+      "legendary": {
+        "type": "minecraft:model",
+        "model": "bbltcg:item/trading_card_legendary"
+      },
+      "rare": {
+        "type": "minecraft:model",
+        "model": "bbltcg:item/trading_card_rare"
+      },
+      "uncommon": {
+        "type": "minecraft:model",
+        "model": "bbltcg:item/trading_card_uncommon"
+      }
+    }
+  }
+}

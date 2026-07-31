@@ -1,0 +1,9 @@
+{
+  "item.bbltcg.trading_card": "Trading Card",
+  "itemGroup.bbltcg": "BBL Trading Cards",
+  "rarity.common": "Common",
+  "rarity.epic": "Epic",
+  "rarity.legendary": "Legendary",
+  "rarity.rare": "Rare",
+  "rarity.uncommon": "Uncommon"
+}

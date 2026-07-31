@@ -1,0 +1,42 @@
+{
+  "type": "bbltcg:pack_opening",
+  "amount_of_cards": 5,
+  "card_pack": "bbltcg:basic_card_pack",
+  "cards": [
+    {
+      "rarity": "common",
+      "stack": {
+        "id": "minecraft:stone"
+      },
+      "weight": 100
+    },
+    {
+      "rarity": "common",
+      "stack": {
+        "id": "minecraft:cobblestone"
+      },
+      "weight": 100
+    },
+    {
+      "rarity": "common",
+      "stack": {
+        "id": "minecraft:dirt"
+      },
+      "weight": 100
+    },
+    {
+      "rarity": "common",
+      "stack": {
+        "id": "minecraft:gravel"
+      },
+      "weight": 100
+    },
+    {
+      "rarity": "common",
+      "stack": {
+        "id": "minecraft:sand"
+      },
+      "weight": 100
+    }
+  ]
+}
