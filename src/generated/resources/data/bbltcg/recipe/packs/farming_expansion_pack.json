@@ -1,0 +1,119 @@
+{
+  "type": "bbltcg:pack_opening",
+  "amount_of_cards": 5,
+  "card_pack": "bbltcg:farming_expansion_pack",
+  "cards": [
+    {
+      "rarity": "common",
+      "stack": {
+        "id": "minecraft:wooden_hoe"
+      },
+      "weight": 100
+    },
+    {
+      "rarity": "common",
+      "stack": {
+        "id": "minecraft:wheat_seeds"
+      },
+      "weight": 100
+    },
+    {
+      "rarity": "common",
+      "stack": {
+        "id": "minecraft:sugar_cane"
+      },
+      "weight": 100
+    },
+    {
+      "rarity": "common",
+      "stack": {
+        "id": "minecraft:cactus"
+      },
+      "weight": 100
+    },
+    {
+      "rarity": "uncommon",
+      "stack": {
+        "id": "minecraft:stone_hoe"
+      },
+      "weight": 50
+    },
+    {
+      "rarity": "uncommon",
+      "stack": {
+        "id": "minecraft:copper_hoe"
+      },
+      "weight": 50
+    },
+    {
+      "rarity": "uncommon",
+      "stack": {
+        "id": "minecraft:iron_hoe"
+      },
+      "weight": 50
+    },
+    {
+      "rarity": "uncommon",
+      "stack": {
+        "id": "minecraft:carrot"
+      },
+      "weight": 50
+    },
+    {
+      "rarity": "uncommon",
+      "stack": {
+        "id": "minecraft:potato"
+      },
+      "weight": 50
+    },
+    {
+      "rarity": "uncommon",
+      "stack": {
+        "id": "minecraft:beetroot_seeds"
+      },
+      "weight": 50
+    },
+    {
+      "rarity": "rare",
+      "stack": {
+        "id": "minecraft:golden_hoe"
+      },
+      "weight": 25
+    },
+    {
+      "rarity": "rare",
+      "stack": {
+        "id": "minecraft:melon_seeds"
+      },
+      "weight": 25
+    },
+    {
+      "rarity": "rare",
+      "stack": {
+        "id": "minecraft:pumpkin_seeds"
+      },
+      "weight": 25
+    },
+    {
+      "rarity": "epic",
+      "stack": {
+        "id": "minecraft:diamond_hoe"
+      },
+      "weight": 10
+    },
+    {
+      "rarity": "epic",
+      "stack": {
+        "id": "minecraft:sweet_berries"
+      },
+      "weight": 10
+    },
+    {
+      "rarity": "legendary",
+      "stack": {
+        "id": "minecraft:netherite_hoe"
+      },
+      "weight": 1
+    }
+  ]
+}

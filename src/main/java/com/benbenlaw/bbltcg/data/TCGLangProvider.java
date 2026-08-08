@@ -19,6 +19,9 @@ public class TCGLangProvider extends LanguageProvider {
         //Items
         add("item.bbltcg.trading_card", "Trading Card");
 
+        //Blocks
+        add("block.bbltcg.pack_opener", "Pack Opener");
+
         //Rarity
         add("rarity.common", "Common");
         add("rarity.uncommon", "Uncommon");

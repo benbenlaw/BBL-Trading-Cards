@@ -1,0 +1,63 @@
+{
+  "type": "bbltcg:pack_opening",
+  "amount_of_cards": 5,
+  "card_pack": "bbltcg:ores_expansion_pack",
+  "cards": [
+    {
+      "rarity": "common",
+      "stack": {
+        "id": "minecraft:coal_ore"
+      },
+      "weight": 100
+    },
+    {
+      "rarity": "uncommon",
+      "stack": {
+        "id": "minecraft:copper_ore"
+      },
+      "weight": 50
+    },
+    {
+      "rarity": "uncommon",
+      "stack": {
+        "id": "minecraft:iron_ore"
+      },
+      "weight": 50
+    },
+    {
+      "rarity": "uncommon",
+      "stack": {
+        "id": "minecraft:lapis_ore"
+      },
+      "weight": 50
+    },
+    {
+      "rarity": "rare",
+      "stack": {
+        "id": "minecraft:gold_ore"
+      },
+      "weight": 25
+    },
+    {
+      "rarity": "rare",
+      "stack": {
+        "id": "minecraft:redstone_ore"
+      },
+      "weight": 25
+    },
+    {
+      "rarity": "epic",
+      "stack": {
+        "id": "minecraft:diamond_ore"
+      },
+      "weight": 10
+    },
+    {
+      "rarity": "legendary",
+      "stack": {
+        "id": "minecraft:emerald_ore"
+      },
+      "weight": 1
+    }
+  ]
+}

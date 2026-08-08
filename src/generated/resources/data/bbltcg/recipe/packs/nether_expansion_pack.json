@@ -1,0 +1,98 @@
+{
+  "type": "bbltcg:pack_opening",
+  "amount_of_cards": 5,
+  "card_pack": "bbltcg:nether_expansion_pack",
+  "cards": [
+    {
+      "rarity": "common",
+      "stack": {
+        "id": "minecraft:netherrack"
+      },
+      "weight": 100
+    },
+    {
+      "rarity": "common",
+      "stack": {
+        "id": "minecraft:soul_sand"
+      },
+      "weight": 90
+    },
+    {
+      "rarity": "common",
+      "stack": {
+        "id": "minecraft:soul_soil"
+      },
+      "weight": 80
+    },
+    {
+      "rarity": "common",
+      "stack": {
+        "id": "minecraft:nether_brick"
+      },
+      "weight": 80
+    },
+    {
+      "rarity": "uncommon",
+      "stack": {
+        "id": "minecraft:crimson_fungus"
+      },
+      "weight": 50
+    },
+    {
+      "rarity": "uncommon",
+      "stack": {
+        "id": "minecraft:warped_fungus"
+      },
+      "weight": 50
+    },
+    {
+      "rarity": "rare",
+      "stack": {
+        "id": "minecraft:glowstone"
+      },
+      "weight": 25
+    },
+    {
+      "rarity": "rare",
+      "stack": {
+        "id": "minecraft:glowstone_dust"
+      },
+      "weight": 25
+    },
+    {
+      "rarity": "epic",
+      "stack": {
+        "id": "minecraft:quartz"
+      },
+      "weight": 10
+    },
+    {
+      "rarity": "epic",
+      "stack": {
+        "id": "minecraft:gold_nugget"
+      },
+      "weight": 10
+    },
+    {
+      "rarity": "epic",
+      "stack": {
+        "id": "minecraft:blaze_rod"
+      },
+      "weight": 10
+    },
+    {
+      "rarity": "epic",
+      "stack": {
+        "id": "minecraft:ancient_debris"
+      },
+      "weight": 1
+    },
+    {
+      "rarity": "epic",
+      "stack": {
+        "id": "minecraft:wither_skeleton_skull"
+      },
+      "weight": 1
+    }
+  ]
+}

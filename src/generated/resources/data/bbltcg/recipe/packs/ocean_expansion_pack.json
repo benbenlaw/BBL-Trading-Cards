@@ -1,0 +1,105 @@
+{
+  "type": "bbltcg:pack_opening",
+  "amount_of_cards": 5,
+  "card_pack": "bbltcg:ocean_expansion_pack",
+  "cards": [
+    {
+      "rarity": "common",
+      "stack": {
+        "id": "minecraft:sand"
+      },
+      "weight": 100
+    },
+    {
+      "rarity": "common",
+      "stack": {
+        "id": "minecraft:gravel"
+      },
+      "weight": 100
+    },
+    {
+      "rarity": "common",
+      "stack": {
+        "id": "minecraft:dirt"
+      },
+      "weight": 100
+    },
+    {
+      "rarity": "common",
+      "stack": {
+        "id": "minecraft:salmon"
+      },
+      "weight": 80
+    },
+    {
+      "rarity": "common",
+      "stack": {
+        "id": "minecraft:cod"
+      },
+      "weight": 80
+    },
+    {
+      "rarity": "common",
+      "stack": {
+        "id": "minecraft:ink_sac"
+      },
+      "weight": 80
+    },
+    {
+      "rarity": "uncommon",
+      "stack": {
+        "id": "minecraft:kelp"
+      },
+      "weight": 50
+    },
+    {
+      "rarity": "uncommon",
+      "stack": {
+        "id": "minecraft:seagrass"
+      },
+      "weight": 50
+    },
+    {
+      "rarity": "rare",
+      "stack": {
+        "id": "minecraft:pufferfish"
+      },
+      "weight": 25
+    },
+    {
+      "rarity": "rare",
+      "stack": {
+        "id": "minecraft:sea_pickle"
+      },
+      "weight": 25
+    },
+    {
+      "rarity": "rare",
+      "stack": {
+        "id": "minecraft:tropical_fish"
+      },
+      "weight": 20
+    },
+    {
+      "rarity": "epic",
+      "stack": {
+        "id": "minecraft:prismarine_shard"
+      },
+      "weight": 10
+    },
+    {
+      "rarity": "epic",
+      "stack": {
+        "id": "minecraft:prismarine_crystals"
+      },
+      "weight": 10
+    },
+    {
+      "rarity": "legendary",
+      "stack": {
+        "id": "minecraft:trident"
+      },
+      "weight": 1
+    }
+  ]
+}

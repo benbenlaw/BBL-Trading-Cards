@@ -1,0 +1,56 @@
+{
+  "type": "bbltcg:pack_opening",
+  "amount_of_cards": 5,
+  "card_pack": "bbltcg:end_expansion_pack",
+  "cards": [
+    {
+      "rarity": "common",
+      "stack": {
+        "id": "minecraft:end_stone"
+      },
+      "weight": 100
+    },
+    {
+      "rarity": "uncommon",
+      "stack": {
+        "id": "minecraft:chorus_plant"
+      },
+      "weight": 50
+    },
+    {
+      "rarity": "uncommon",
+      "stack": {
+        "id": "minecraft:purpur_block"
+      },
+      "weight": 50
+    },
+    {
+      "rarity": "rare",
+      "stack": {
+        "id": "minecraft:chorus_fruit"
+      },
+      "weight": 25
+    },
+    {
+      "rarity": "epic",
+      "stack": {
+        "id": "minecraft:elytra"
+      },
+      "weight": 10
+    },
+    {
+      "rarity": "legendary",
+      "stack": {
+        "id": "minecraft:dragon_egg"
+      },
+      "weight": 1
+    },
+    {
+      "rarity": "legendary",
+      "stack": {
+        "id": "minecraft:dragon_head"
+      },
+      "weight": 1
+    }
+  ]
+}

@@ -29,7 +29,7 @@
       "stack": {
         "id": "minecraft:gravel"
       },
-      "weight": 100
+      "weight": 75
     },
     {
       "rarity": "common",
@@ -37,6 +37,76 @@
         "id": "minecraft:sand"
       },
       "weight": 100
+    },
+    {
+      "rarity": "common",
+      "stack": {
+        "id": "minecraft:clay"
+      },
+      "weight": 50
+    },
+    {
+      "rarity": "common",
+      "stack": {
+        "id": "minecraft:acacia_log"
+      },
+      "weight": 25
+    },
+    {
+      "rarity": "common",
+      "stack": {
+        "id": "minecraft:birch_log"
+      },
+      "weight": 25
+    },
+    {
+      "rarity": "common",
+      "stack": {
+        "id": "minecraft:cherry_log"
+      },
+      "weight": 25
+    },
+    {
+      "rarity": "common",
+      "stack": {
+        "id": "minecraft:oak_log"
+      },
+      "weight": 25
+    },
+    {
+      "rarity": "common",
+      "stack": {
+        "id": "minecraft:jungle_log"
+      },
+      "weight": 25
+    },
+    {
+      "rarity": "common",
+      "stack": {
+        "id": "minecraft:dark_oak_log"
+      },
+      "weight": 25
+    },
+    {
+      "rarity": "common",
+      "stack": {
+        "id": "minecraft:mangrove_log"
+      },
+      "weight": 25
+    },
+    {
+      "rarity": "common",
+      "stack": {
+        "id": "minecraft:pale_oak_log"
+      },
+      "weight": 25
+    },
+    {
+      "rarity": "common",
+      "stack": {
+        "id": "minecraft:spruce_log"
+      },
+      "weight": 25
     }
   ]
 }

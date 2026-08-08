@@ -1,3 +1,13 @@
-// 26.1.2	2026-07-30T12:10:19.9955007	bbltcg Recipes
+// 26.1.2	2026-07-31T13:48:55.4798214	bbltcg Recipes
 541646f2ca8f2c9787fb7ef3b4a716e6e30ce501 data/bbltcg/advancement/recipes/packs/packs/basic_card_pack.json
-28a98a6c27f9c0971bf8dd875d2c90e30339a4b0 data/bbltcg/recipe/packs/basic_card_pack.json
+5078d61938e6a7ae80053ff138642fc4e3ec6126 data/bbltcg/advancement/recipes/packs/packs/end_expansion_pack.json
+9d5f7157e2a963137cec7aaf9d7458eb5480b484 data/bbltcg/advancement/recipes/packs/packs/farming_expansion_pack.json
+8c94e5e4a6d266e7e6b90e2a6626e9df2b52fe6b data/bbltcg/advancement/recipes/packs/packs/nether_expansion_pack.json
+72431bf593f525c618eec611418551fed3aaa40f data/bbltcg/advancement/recipes/packs/packs/ocean_expansion_pack.json
+fbcbeb8ce2401d8419c756494ac7feb382f005ea data/bbltcg/advancement/recipes/packs/packs/ores_expansion_pack.json
+9bc79520e80edbba3e23017d315f24ddafad62f6 data/bbltcg/recipe/packs/basic_card_pack.json
+5e119f97667734e60f81f43b10d3cdde57517665 data/bbltcg/recipe/packs/end_expansion_pack.json
+1edd1dd80ae757b7a0e7dfac7ec3f895f54b7b9f data/bbltcg/recipe/packs/farming_expansion_pack.json
+b366405ab1e8ddb37554e77ce4ae6ca615d9eb9b data/bbltcg/recipe/packs/nether_expansion_pack.json
+d14e27b5ec07905a84b655848996d35116781e85 data/bbltcg/recipe/packs/ocean_expansion_pack.json
+745642edbf1a729f637db2c7da191f13e4a354a0 data/bbltcg/recipe/packs/ores_expansion_pack.json
